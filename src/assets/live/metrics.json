@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "login": "ma9911",
-  "observedAt": "2026-12-14T14:02:00.804Z",
+  "observedAt": "2026-12-15T13:55:49.678Z",
   "refreshHours": 6,
   "window": {
-    "since": "2026-11-15T00:00:00.000Z",
-    "until": "2026-12-14T14:02:00.804Z",
+    "since": "2026-11-16T00:00:00.000Z",
+    "until": "2026-12-15T13:55:49.678Z",
     "timezone": "UTC"
   },
   "scope": "Owned public repositories including forks; unique default-branch commits by all authors. Language bytes describe repositories, not skill or authorship. Public events are a limited activity feed, not visitor analytics.",
@@ -14,7 +14,7 @@
     "forks": 0,
     "stars": 0,
     "openIssuesAndPullRequests": 0,
-    "uniqueCommits30d": 30
+    "uniqueCommits30d": 29
   },
   "repositories": [
     {
@@ -38,10 +38,6 @@
     "Makefile": 60
   },
   "daily": [
-    {
-      "day": "2026-11-15",
-      "commits": 2
-    },
     {
       "day": "2026-11-16",
       "commits": 1
@@ -156,6 +152,10 @@
     },
     {
       "day": "2026-12-14",
+      "commits": 1
+    },
+    {
+      "day": "2026-12-15",
       "commits": 0
     }
   ],
@@ -171,9 +171,9 @@
   "sources": [
     "https://api.github.com/users/ma9911/repos?type=owner&sort=full_name&per_page=100&page=1",
     "https://api.github.com/repos/ma9911/caption-workshop/languages",
-    "https://api.github.com/repos/ma9911/caption-workshop/commits?sha=main&since=2026-11-15T00:00:00.000Z&until=2026-12-14T14:02:00.804Z&per_page=100&page=1",
+    "https://api.github.com/repos/ma9911/caption-workshop/commits?sha=main&since=2026-11-16T00:00:00.000Z&until=2026-12-15T13:55:49.678Z&per_page=100&page=1",
     "https://api.github.com/repos/ma9911/ma9911/languages",
-    "https://api.github.com/repos/ma9911/ma9911/commits?sha=main&since=2026-11-15T00:00:00.000Z&until=2026-12-14T14:02:00.804Z&per_page=100&page=1",
+    "https://api.github.com/repos/ma9911/ma9911/commits?sha=main&since=2026-11-16T00:00:00.000Z&until=2026-12-15T13:55:49.678Z&per_page=100&page=1",
     "https://api.github.com/users/ma9911/events/public?per_page=100&page=1"
   ],
   "automation": {
