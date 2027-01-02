@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "login": "ma9911",
-  "observedAt": "2027-01-01T06:52:44.629Z",
+  "observedAt": "2027-01-02T06:09:44.746Z",
   "refreshHours": 6,
   "window": {
-    "since": "2026-12-03T00:00:00.000Z",
-    "until": "2027-01-01T06:52:44.629Z",
+    "since": "2026-12-04T00:00:00.000Z",
+    "until": "2027-01-02T06:09:44.746Z",
     "timezone": "UTC"
   },
   "scope": "Owned public repositories including forks; unique default-branch commits by all authors. Language bytes describe repositories, not skill or authorship. Public events are a limited activity feed, not visitor analytics.",
@@ -38,10 +38,6 @@
     "Batchfile": 230
   },
   "daily": [
-    {
-      "day": "2026-12-03",
-      "commits": 1
-    },
     {
       "day": "2026-12-04",
       "commits": 1
@@ -156,6 +152,10 @@
     },
     {
       "day": "2027-01-01",
+      "commits": 1
+    },
+    {
+      "day": "2027-01-02",
       "commits": 0
     }
   ],
@@ -172,9 +172,9 @@
   "sources": [
     "https://api.github.com/users/ma9911/repos?type=owner&sort=full_name&per_page=100&page=1",
     "https://api.github.com/repos/ma9911/caption-workshop/languages",
-    "https://api.github.com/repos/ma9911/caption-workshop/commits?sha=main&since=2026-12-03T00:00:00.000Z&until=2027-01-01T06:52:44.629Z&per_page=100&page=1",
+    "https://api.github.com/repos/ma9911/caption-workshop/commits?sha=main&since=2026-12-04T00:00:00.000Z&until=2027-01-02T06:09:44.746Z&per_page=100&page=1",
     "https://api.github.com/repos/ma9911/ma9911/languages",
-    "https://api.github.com/repos/ma9911/ma9911/commits?sha=main&since=2026-12-03T00:00:00.000Z&until=2027-01-01T06:52:44.629Z&per_page=100&page=1",
+    "https://api.github.com/repos/ma9911/ma9911/commits?sha=main&since=2026-12-04T00:00:00.000Z&until=2027-01-02T06:09:44.746Z&per_page=100&page=1",
     "https://api.github.com/users/ma9911/events/public?per_page=100&page=1"
   ],
   "automation": {
